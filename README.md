@@ -1,6 +1,6 @@
 # Certifying Classifier Decisions from Partially Oriented Graphs
 
-Core code for the paper by Yoonhyuk Choi and Chong-Kwon Kim. The three scripts verify predictions of frozen classifiers. A certificate means that every directed graph compatible with the released fields gives the same winning class. The classifier can still be wrong about the ground-truth label.
+The three scripts verify predictions of frozen classifiers. A certificate means that every directed graph compatible with the released fields gives the same winning class. The classifier can still be wrong about the ground-truth label.
 
 | Script | What it computes |
 | --- | --- |
